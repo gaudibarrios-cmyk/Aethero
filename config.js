@@ -45,7 +45,7 @@ global.config = {
 }
 
 global.config.userRoles = {
-    "34622580069": {
+    "584125265914": {
         root: true,
         owner: true,
         mod: true,
